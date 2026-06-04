@@ -3,6 +3,6 @@
 This file documents the exact notations and conventions 
 
 
-# Variables naming
+# Variables
 
 # Special functions
