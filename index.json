@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "math-physics",
+      "type": "spec",
+      "name": "Math Physics",
+      "description": "Research guidelines for mathematical physics and computational mathematics projects.",
+      "path": "specs/math-physics",
+      "tags": ["math", "physics", "research", "computational-mathematics"]
+    }
+  ]
+}
