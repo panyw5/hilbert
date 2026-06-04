@@ -18,7 +18,6 @@ Installed spec layers:
 - `core-tests`
 - `math-tests`
 - `phy-tests`
-- `guides`
 
 ## Usage
 

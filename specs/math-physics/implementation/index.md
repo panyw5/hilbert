@@ -1,6 +1,6 @@
 # Index
 
-This file documents the index of code implementation guidelines for the mathematics and physics research project.
+This file indexes the guidelines for code implementation.
 
 1. Data representations: [data-representations.md](data-representations.md)
 2. Algorithm guidelines: [algorithm-guidelines.md](algorithm-guidelines.md)
