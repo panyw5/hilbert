@@ -1,16 +1,10 @@
 # Research Thinking Guides
 
-> **Purpose**: expand your reasoning before turning mathematical structure into code, experiments, or claims.
+This file documents the available research thinking guides for turning mathematical structure into code, experiments, and claims.
 
----
-
-## Available Guides
-
-| Guide | Purpose | When to Use |
-|-------|---------|-------------|
-| [Abstraction to Computation](./abstraction-to-computation.md) | Turn a definition into a canonical computational object | When introducing a new mathematical structure |
-| [Conjecture Validation](./conjecture-validation.md) | Stress-test experimental patterns before trusting them | When a computation suggests a theorem or formula |
-| [Reuse Existing Constructions](./reuse-existing-constructions.md) | Avoid duplicating equivalent constructions or benchmark families | When adding a new representation or helper routine |
+1. Abstraction to computation guide: [abstraction-to-computation.md](abstraction-to-computation.md)
+2. Conjecture validation guide: [conjecture-validation.md](conjecture-validation.md)
+3. Reuse existing constructions guide: [reuse-existing-constructions.md](reuse-existing-constructions.md)
 
 ---
 

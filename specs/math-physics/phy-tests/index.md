@@ -1,12 +1,6 @@
 # Physical Tests Guidelines
 
-> Define how actual computations are checked against physical expectations.
+This file documents how actual computations are checked against physical expectations.
 
----
-
-## What to Capture
-
-- expected observables or selection rules
-- symmetry constraints and invariance checks
-- limit behavior and consistency checks
-- comparison with known physical models or protected quantities
+1. Limits and consistency: [limits-and-consistency.md](limits-and-consistency.md)
+2. Observables and symmetries: [observables-and-symmetries.md](observables-and-symmetries.md)

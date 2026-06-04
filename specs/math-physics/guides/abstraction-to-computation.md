@@ -1,6 +1,6 @@
 # Abstraction to Computation Guide
 
-Use this guide when translating a mathematical definition into a computational object.
+This file documents how to translate a mathematical definition into a computational object.
 
 Ask:
 

@@ -1,23 +1,7 @@
-# Implementation Guidelines
+# Index
 
-> Define how mathematical and physical definitions become concrete program structures in this repository.
+This file documents the index of code implementation guidelines for the mathematics and physics research project.
 
----
-
-## What to Capture
-
-- internal data representations for core objects
-- algorithm implementation patterns and decomposition rules
-- module and package boundaries
-- performance and caching expectations
-- boundaries between reusable library code, experiments, and disposable scripts
-
----
-
-## Suggested Sections
-
-1. Data representations
-2. Algorithm patterns
-3. Module boundaries
-4. Performance and caching
-5. Reuse and artifact boundaries
+1. Data representations: [data-representations.md](data-representations.md)
+2. Algorithm guidelines: [algorithm-guidelines.md](algorithm-guidelines.md)
+3. Performance and caching: [performance-and-caching.md](performance-and-caching.md)

@@ -1,6 +1,6 @@
 # Reuse Existing Constructions Guide
 
-Before adding a new construction, search for an equivalent object or helper already present in the project.
+This file documents how to reuse equivalent objects or helpers that are already present in the project before adding a new construction.
 
 Check:
 

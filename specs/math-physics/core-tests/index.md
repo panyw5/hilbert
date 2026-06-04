@@ -1,13 +1,5 @@
 # Core Tests Guidelines
 
-> Describe the engineering-level test expectations for this codebase as a software project.
+This file documents the engineering-level test expectations for this mathematics and physics research project as a software codebase.
 
----
-
-## What to Capture
-
-- unit and integration test scope
-- interface stability expectations
-- regression coverage expectations
-- performance or resource baselines when relevant
-- what must be tested before code changes are treated as safe
+1. guidelines: [test-guidelines](test-guidelines)

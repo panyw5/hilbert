@@ -1,6 +1,6 @@
 # Limits and Consistency
 
-Describe the physical limits and consistency conditions used to validate results.
+This file documents the physical limits and consistency conditions used to validate results.
 
 Include:
 

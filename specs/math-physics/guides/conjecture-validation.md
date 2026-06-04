@@ -1,6 +1,6 @@
 # Conjecture Validation Guide
 
-Use this guide before treating a computational observation as a serious conjecture.
+This file documents how to evaluate a computational observation before treating it as a serious conjecture.
 
 Ask:
 

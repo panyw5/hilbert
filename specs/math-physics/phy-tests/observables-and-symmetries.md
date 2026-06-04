@@ -1,6 +1,6 @@
 # Observables and Symmetries
 
-Document the physical quantities and symmetry-based checks that computed results should satisfy.
+This file documents the physical quantities and symmetry-based checks that computed results should satisfy.
 
 Include:
 
