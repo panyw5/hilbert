@@ -1,13 +1,13 @@
 # Data Representations
 
-This file documents how definitions are realized in code.
+This file documents how math definitions are realized in code.
 
 
 # Guidlines (MANDATORY)
 
 ## Preparation
 Before implementing any code, **FOLLOW THESE STEPS**:
-- Determine and list the math or physics objects/quantities to be represented in code.
+- Determine/list the math or physics objects/quantities to be represented in code.
 - Determine the conceptual/mathematical/physical relations between these objects/quantities.
 - Produce a dependency graph/diagram, ask user for approval and feedback, and update until the graph is finalized.
 - Design the variable naming, code structure and api to reflect the dependency graph, and ask user for approval and feedback until the design is finalized.
