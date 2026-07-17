@@ -7,6 +7,12 @@ Place your test files under `tests/` directory. Create subdirectories for differ
 
 **Read `tests/index.md` for test structure**
 
+# test-file naming conventions
+
+- In general, test file names should explicitly indicate the **target** being tested (e.g. `test_<target>.py`)
+- target name should **match** the function/class name in the codebase
+- `python` test files should be named `test_<target>.py`
+
 
 # What to test
 The tests should focus on testing the **core functionality** of the project as a software project
