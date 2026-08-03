@@ -24,12 +24,14 @@ Installed spec layers:
 Install the template during Trellis initialization:
 
 ```bash
-trellis init --registry gh:panyw5/hilbert --template math-physics
+trellis init --registry gh:panyw5/hilbert --template math-physics --overwrite
 ```
+> `--overwrite` 会替换已有的 `.trellis/spec` 目录；如需保留其中的自定义内容，请先备份。
+>
 > 有时 trellis 会将本项目 spec 缓存，导致本仓库更新后的 specs 无法正确安装，请自行删除 `~/.cache/giget/gh/panyw5-hilbert` 缓存文件
 
 Pin a release tag for reproducible setup:
 
 ```bash
-trellis init --registry gh:panyw5/hilbert#v1.0.0 --template math-physics
+trellis init --registry gh:panyw5/hilbert#v1.0.0 --template math-physics --overwrite
 ```
